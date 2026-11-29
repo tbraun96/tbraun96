@@ -878,6 +878,7 @@
       ],
       "sources": [
         "vortex-repo",
+        "vortex-npm",
         "github-api"
       ]
     }
@@ -1110,6 +1111,11 @@
     "vortex-repo": {
       "title": "vortex README, docs/design/09-bench.md and bench/results/cores-t4.jsonl at commit 9965f9e",
       "url": "https://github.com/Avarok-Cybersecurity/vortex",
+      "retrieved": "2026-11-28"
+    },
+    "vortex-npm": {
+      "title": "@avarok/vortex on npm (0.1.0, published 2026-11-28)",
+      "url": "https://www.npmjs.com/package/@avarok/vortex",
       "retrieved": "2026-11-28"
     }
   }
