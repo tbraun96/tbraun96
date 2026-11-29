@@ -829,6 +829,58 @@
         "github-api",
         "crates-io"
       ]
+    },
+    {
+      "id": "vortex",
+      "name": "vortex",
+      "category": "Open Source · Node.js & Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://vortex.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/vortex",
+      "start": "2026-11",
+      "end": "present",
+      "description": "A drop-in replacement for piscina 5.3.2, the Node.js worker thread pool: the same API, options, events and error messages over a lock-free shared-memory core, in plain JavaScript (the default) or no_std Rust compiled to WebAssembly. piscina's own test suite passes against it unmodified.",
+      "technologies": [
+        "Node.js",
+        "TypeScript",
+        "Rust",
+        "WebAssembly",
+        "SharedArrayBuffer",
+        "Atomics"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from piscina is one changed import; its unmodified 154-test suite passes on both cores (149 pass, 5 skipped by the suite's own conditions, 0 fail)",
+        "Queues, placement, completion and worker accounting live in one SharedArrayBuffer; small arguments and results never touch a MessagePort",
+        "Two implementations of one core specification, held to byte-identical results by a differential test; the Rust core is no_std, with no allocator and no locks, checked with loom models",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "echo throughput of the Rust core against piscina 5.3.2 at 4 threads (686k against 131k tasks/s)",
+          "value": "5.2x",
+          "source": "github.com/Avarok-Cybersecurity/vortex/blob/9965f9e/bench/results/cores-t4.jsonl and docs/design/09-bench.md (Apple M4 Pro, 48 GB, Node v22.23.3, median of 5)",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "label": "echo throughput of the default JS core against piscina 5.3.2 at 4 threads (622k against 131k tasks/s)",
+          "value": "4.7x",
+          "source": "github.com/Avarok-Cybersecurity/vortex/blob/9965f9e/bench/results/cores-t4.jsonl and docs/design/09-bench.md (Apple M4 Pro, 48 GB, Node v22.23.3, median of 5)",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "label": "lower p50 round-trip latency than piscina 5.3.2 at 4 threads (4.4 against 11.7 µs)",
+          "value": "2.7x",
+          "source": "github.com/Avarok-Cybersecurity/vortex/blob/9965f9e/bench/results/cores-t4.jsonl and docs/design/09-bench.md (Apple M4 Pro, 48 GB, Node v22.23.3, median of 5)",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "sources": [
+        "vortex-repo",
+        "vortex-npm",
+        "github-api"
+      ]
     }
   ],
   "skills": {
@@ -1055,6 +1107,16 @@
       "title": "Synopsys Completes Acquisition of Ansys (press release, 2025-07-17)",
       "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys",
       "retrieved": "2026-11-23"
+    },
+    "vortex-repo": {
+      "title": "vortex README, docs/design/09-bench.md and bench/results/cores-t4.jsonl at commit 9965f9e",
+      "url": "https://github.com/Avarok-Cybersecurity/vortex",
+      "retrieved": "2026-11-28"
+    },
+    "vortex-npm": {
+      "title": "@avarok/vortex on npm (0.1.0, published 2026-11-28)",
+      "url": "https://www.npmjs.com/package/@avarok/vortex",
+      "retrieved": "2026-11-28"
     }
   }
 }

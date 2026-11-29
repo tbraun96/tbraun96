@@ -30,6 +30,7 @@ AI inference innovator and Rust expert. Co-Founder of Atlas Cybernetics and crea
 | [**synchronized.work**](https://synchronized.work) | Cross-person coordination for coding agents: one live tree of projects, tasks, people, agents and progress, with post-quantum signed prompts and Sign in with Citadel. | Rust · WebAssembly · Cloudflare Workers |
 | [**Applied Machine Learning on DGX Spark**](https://huggingface.co/Avarok) | Quantizing, serving and optimizing open LLMs on 2x NVIDIA DGX Spark: published quantized models on Hugging Face and an optimized vLLM image for DGX Spark that ran novel NVFP4 quants with a single command, the work that led to the Atlas Inference Engine. | vLLM · NVFP4 · GGUF |
 | [**heic-rs**](https://github.com/tbraun96/heic-rs) | A pure-Rust HEIC/HEIF image decoder with no libheif, no C toolchain and no unsafe code, published on crates.io. | Rust · Image Codecs · no\_std |
+| [**vortex**](https://vortex.avarok.net) | A drop-in replacement for piscina 5.3.2, the Node.js worker thread pool: the same API, options, events and error messages over a lock-free shared-memory core, in plain JavaScript (the default) or no\_std Rust compiled to WebAssembly. | Node.js · TypeScript · Rust |
 
 ## Experience
 
