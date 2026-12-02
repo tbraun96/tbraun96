@@ -31,6 +31,7 @@ AI inference innovator and Rust expert. Co-Founder of Atlas Cybernetics and crea
 | [**Applied Machine Learning on DGX Spark**](https://huggingface.co/Avarok) | Quantizing, serving and optimizing open LLMs on 2x NVIDIA DGX Spark: published quantized models on Hugging Face and an optimized vLLM image for DGX Spark that ran novel NVFP4 quants with a single command, the work that led to the Atlas Inference Engine. | vLLM · NVFP4 · GGUF |
 | [**heic-rs**](https://github.com/tbraun96/heic-rs) | A pure-Rust HEIC/HEIF image decoder with no libheif, no C toolchain and no unsafe code, published on crates.io. | Rust · Image Codecs · no\_std |
 | [**vortex**](https://vortex.avarok.net) | A drop-in replacement for piscina 5.3.2, the Node.js worker thread pool: the same API, options, events and error messages over a lock-free shared-memory core, in plain JavaScript (the default) or no\_std Rust compiled to WebAssembly. | Node.js · TypeScript · Rust |
+| [**perennial**](https://perennial.avarok.net) | A drop-in replacement for the im and im-rc 15.1 Rust crates: persistent HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone and structural sharing, under the same paths and signatures, written independently with no unsafe code. | Rust · no\_std · Persistent data structures |
 
 ## Experience
 

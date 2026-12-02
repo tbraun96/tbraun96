@@ -881,6 +881,58 @@
         "vortex-npm",
         "github-api"
       ]
+    },
+    {
+      "id": "perennial",
+      "name": "perennial",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://perennial.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/perennial",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the im and im-rc 15.1 Rust crates: persistent HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone and structural sharing, under the same paths and signatures, written independently with no unsafe code. cargo's own test suites pass with it in place of im-rc.",
+      "technologies": [
+        "Rust",
+        "no_std",
+        "Persistent data structures",
+        "RRB trees",
+        "CHAMP tries",
+        "B+trees"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from im-rc is one renamed dependency; cargo's library tests (192) and resolver tests (93) pass with perennial-rc in place of im-rc",
+        "An RRB Vector with O(log n) concat and split, a B+tree OrdMap with counted children and a CHAMP HashMap, over one pointer abstraction for Rc and Arc",
+        "Differential tests against imbl, im-rc and std found three defects in those crates, each pinned as a test; the panic-safety advisory classes run under Miri in CI",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "Vector concatenation against imbl 7.0.2 at n = 100,000 (317 ns against 9.09 µs per append)",
+          "value": "28.7x",
+          "source": "github.com/Avarok-Cybersecurity/perennial/blob/dccad00/bench/results/2026-12-01-apple-m3-max.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.0, median of 5 processes)",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "label": "Vector concatenation against im-rc 15.1.0 at n = 100,000 (278 ns against 11.5 µs per append)",
+          "value": "41.5x",
+          "source": "github.com/Avarok-Cybersecurity/perennial/blob/dccad00/bench/results/2026-12-01-apple-m3-max.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.0, median of 5 processes)",
+          "retrieved": "2026-12-01"
+        },
+        {
+          "label": "HashMap iteration against im-rc 15.1.0 at n = 100,000 (3.94 against 33.1 ns per element)",
+          "value": "8.4x",
+          "source": "github.com/Avarok-Cybersecurity/perennial/blob/dccad00/bench/results/2026-12-01-apple-m3-max.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.0, median of 5 processes)",
+          "retrieved": "2026-12-01"
+        }
+      ],
+      "sources": [
+        "perennial-repo",
+        "perennial-crates",
+        "github-api"
+      ]
     }
   ],
   "skills": {
@@ -1117,6 +1169,16 @@
       "title": "@avarok/vortex on npm (0.1.0, published 2026-11-28)",
       "url": "https://www.npmjs.com/package/@avarok/vortex",
       "retrieved": "2026-11-28"
+    },
+    "perennial-repo": {
+      "title": "perennial README, docs/design/06-bench.md and bench/results/2026-12-01-apple-m3-max.jsonl at commit dccad00",
+      "url": "https://github.com/Avarok-Cybersecurity/perennial",
+      "retrieved": "2026-12-01"
+    },
+    "perennial-crates": {
+      "title": "perennial on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/perennial",
+      "retrieved": "2026-12-01"
     }
   }
 }
