@@ -933,6 +933,58 @@
         "perennial-crates",
         "github-api"
       ]
+    },
+    {
+      "id": "glance",
+      "name": "glance",
+      "category": "Open Source · JavaScript, Rust & WebAssembly",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://glance.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/glance",
+      "start": "2026-11",
+      "end": "present",
+      "description": "An accessibility testing engine with the window.axe interface of axe-core 4.14.1: the same calls, options and results object for the 71 rules it implements. A collector reads the page once into a compact snapshot and the rules run over it in a no_std Rust core compiled to WebAssembly, embedded in one injectable script. Written clean-room from a specification of the public interface, W3C standards and black-box behaviour.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "TypeScript",
+        "WCAG",
+        "WAI-ARIA",
+        "Playwright"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from axe-core is one changed import; a differential suite runs every case under both engines three ways and compares the results objects field by field, alongside the W3C ACT test cases",
+        "One walk of the page into flat columns of structure, styles and layout; shared facts such as roles, accessible names and visibility are computed once for all rules",
+        "Property tests, fuzzing of the snapshot decoder and colour parser, and a fast mode whose findings are checked in CI to be a subset of exact mode's",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster axe.run than axe-core 4.14.1 on a 16,918-element Wikipedia article, same 71 rules (581 against 1,761 ms)",
+          "value": "3.0x",
+          "source": "github.com/Avarok-Cybersecurity/glance/blob/fd8b5fd/bench/results/whole-2026-12-01.jsonl and docs/design/07-bench.md (Apple M3 Max, 64 GB, Chromium 159, Node v22.23.2, median of 5, a fresh page per sample)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "label": "faster axe.run than axe-core 4.14.1 on the 15,024-element WHATWG parsing chapter, same 71 rules (578 against 1,525 ms)",
+          "value": "2.6x",
+          "source": "github.com/Avarok-Cybersecurity/glance/blob/fd8b5fd/bench/results/whole-2026-12-01.jsonl and docs/design/07-bench.md (Apple M3 Max, 64 GB, Chromium 159, Node v22.23.2, median of 5, a fresh page per sample)",
+          "retrieved": "2026-12-22"
+        },
+        {
+          "label": "faster axe.run than axe-core 4.14.1 on a 2,481-element MDN reference page, same 71 rules (122 against 281 ms)",
+          "value": "2.3x",
+          "source": "github.com/Avarok-Cybersecurity/glance/blob/fd8b5fd/bench/results/whole-2026-12-01.jsonl and docs/design/07-bench.md (Apple M3 Max, 64 GB, Chromium 159, Node v22.23.2, median of 5, a fresh page per sample)",
+          "retrieved": "2026-12-22"
+        }
+      ],
+      "sources": [
+        "glance-repo",
+        "glance-npm",
+        "github-api"
+      ]
     }
   ],
   "skills": {
@@ -1179,6 +1231,16 @@
       "title": "perennial on crates.io (0.1.0)",
       "url": "https://crates.io/crates/perennial",
       "retrieved": "2026-12-01"
+    },
+    "glance-repo": {
+      "title": "glance README, docs/design/07-bench.md and bench/results/whole-2026-12-01.jsonl at commit fd8b5fd",
+      "url": "https://github.com/Avarok-Cybersecurity/glance",
+      "retrieved": "2026-12-22"
+    },
+    "glance-npm": {
+      "title": "@avarok/glance on npm (0.1.0, published 2026-12-02)",
+      "url": "https://www.npmjs.com/package/@avarok/glance",
+      "retrieved": "2026-12-22"
     }
   }
 }
