@@ -32,6 +32,7 @@ AI inference innovator and Rust expert. Co-Founder of Atlas Cybernetics and crea
 | [**heic-rs**](https://github.com/tbraun96/heic-rs) | A pure-Rust HEIC/HEIF image decoder with no libheif, no C toolchain and no unsafe code, published on crates.io. | Rust · Image Codecs · no\_std |
 | [**vortex**](https://vortex.avarok.net) | A drop-in replacement for piscina 5.3.2, the Node.js worker thread pool: the same API, options, events and error messages over a lock-free shared-memory core, in plain JavaScript (the default) or no\_std Rust compiled to WebAssembly. | Node.js · TypeScript · Rust |
 | [**perennial**](https://perennial.avarok.net) | A drop-in replacement for the im and im-rc 15.1 Rust crates: persistent HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone and structural sharing, under the same paths and signatures, written independently with no unsafe code. | Rust · no\_std · Persistent data structures |
+| [**glance**](https://glance.avarok.net) | An accessibility testing engine with the window.axe interface of axe-core 4.14.1: the same calls, options and results object for the 71 rules it implements. | Rust · WebAssembly · TypeScript |
 
 ## Experience
 
