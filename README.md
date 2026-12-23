@@ -34,6 +34,7 @@ AI inference innovator and Rust expert. Co-Founder of Atlas Cybernetics and crea
 | [**perennial**](https://perennial.avarok.net) | A drop-in replacement for the im and im-rc 15.1 Rust crates: persistent HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone and structural sharing, under the same paths and signatures, written independently with no unsafe code. | Rust · no\_std · Persistent data structures |
 | [**glance**](https://glance.avarok.net) | An accessibility testing engine with the window.axe interface of axe-core 4.14.1: the same calls, options and results object for the 71 rules it implements. | Rust · WebAssembly · TypeScript |
 | [**heapdex**](https://heapdex.avarok.net) | A drop-in replacement for the priority-queue 2.7 Rust crate: indexed priority queues (PriorityQueue and DoublePriorityQueue) whose items can have their priority changed or be removed in O(log n), under the same paths and signatures, written independently with no unsafe code. | Rust · no\_std · Heaps |
+| [**swath**](https://swath.avarok.net) | A pure-Rust drop-in for the libvips crate 2.3: thumbnails, resize, crop, blur, sharpen, colour conversion and JPEG, PNG and WebP under the same VipsApp, VipsImage and ops paths and signatures, behaving like libvips 8.19, written independently from a behavioural specification with no C library and no unsafe code. | Rust · no\_std · WebAssembly |
 
 ## Experience
 
