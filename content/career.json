@@ -612,7 +612,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/geoharness",
       "start": "2026-11",
       "end": "present",
-      "description": "A GitHub Action that makes any website agent-ready on Cloudflare's free plan: it builds the site, gives every page a markdown twin served to AI agents on Accept: text/markdown, writes llms.txt, a sitemap and robots.txt Content Signals, gates the build on an evidence-graded GEO score and Lighthouse 100 in all four categories, deploys to Cloudflare Workers or Pages, and verifies the live site with real AI user agents. This site is deployed by it.",
+      "description": "A GitHub Action that makes any website agent-ready on Cloudflare's free plan: it builds the site, gives every page a markdown twin served to AI agents on Accept: text/markdown, writes llms.txt, a sitemap and robots.txt Content Signals, gates the build on an evidence-graded GEO score and Lighthouse (99 in performance, 100 in the other three categories), deploys to Cloudflare Workers or Pages, and verifies the live site with real AI user agents. This site is deployed by it.",
       "technologies": [
         "Rust",
         "WebAssembly",
@@ -626,7 +626,7 @@
       "highlights": [
         "29 evidence-graded checks in 5 scoring categories (AI access, indexability, markdown delivery, extractability, signals), each cited to a published source",
         "Pure WebAssembly core with no filesystem, network, clock or process access; tools pinned by exact version and inputs passed as environment variables, never a shell",
-        "Lighthouse gate: 100 in performance, accessibility, best practices and SEO as the median of 3 runs, locally against the deploy's own wrangler config and again against the live site, with automatic rollback",
+        "Lighthouse gate: 99 in performance and 100 in accessibility, best practices and SEO as the median of 3 runs (a URL that misses is measured 6 more times), locally against the deploy's own wrangler config and again against the live site, with automatic rollback",
         "Live verification with an Accept matrix and eight AI user agents; ACME certificate renewal through Cloudflare DNS-01",
         "Adapters for npm, Vite, SvelteKit, Python, make and static sites"
       ],
