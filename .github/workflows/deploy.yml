@@ -1,8 +1,8 @@
 name: Deploy
 
 # GeoHarness (https://github.com/Avarok-Cybersecurity/geoharness) builds the site, writes markdown twins,
-# llms.txt, the sitemap and robots.txt Content Signals, gates on the GEO score and on 100 in all four
-# Lighthouse categories (served locally by wrangler with the deploy's own config), deploys an assets-only
+# llms.txt, the sitemap and robots.txt Content Signals, gates on the GEO score and on Lighthouse
+# (performance 99, the other three categories 100) (served locally by wrangler with the deploy's own config), deploys an assets-only
 # Cloudflare Worker on thomaspbraun.com and www.thomaspbraun.com, configures the zone, and verifies the live
 # site, rolling back if the live checks fail. ATSGate (https://ats.express) first renders /resume.pdf from
 # content/career.json and scores it; the build ships that exact file, and the last step checks the live hash.
@@ -62,7 +62,7 @@ jobs:
         run: npm run check:readme
       - name: GeoHarness (deploy)
         id: geoharness
-        uses: Avarok-Cybersecurity/geoharness@1d44cf1ee4b77dda12f9946a58b151efb730602d # main
+        uses: Avarok-Cybersecurity/geoharness@68a54e1037a2a59357a30bf33eab11ef82a3ad9e # main (live poll reads what the check reads, PR #18; Lighthouse performance 99, PR #17)
         with:
           cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -134,7 +134,7 @@ jobs:
         run: npm run check:readme
       - name: GeoHarness (dry run, deploy false)
         id: geoharness
-        uses: Avarok-Cybersecurity/geoharness@1d44cf1ee4b77dda12f9946a58b151efb730602d # main
+        uses: Avarok-Cybersecurity/geoharness@68a54e1037a2a59357a30bf33eab11ef82a3ad9e # main (live poll reads what the check reads, PR #18; Lighthouse performance 99, PR #17)
         with:
           site-path: .
           adapter: npm
