@@ -994,6 +994,57 @@
         "glance-npm",
         "github-api"
       ]
+    },
+    {
+      "id": "heapdex",
+      "name": "heapdex",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://heapdex.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/heapdex",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the priority-queue 2.7 Rust crate: indexed priority queues (PriorityQueue and DoublePriorityQueue) whose items can have their priority changed or be removed in O(log n), under the same paths and signatures, written independently with no unsafe code. priority-queue's own test suite passes unmodified against it.",
+      "technologies": [
+        "Rust",
+        "no_std",
+        "Heaps",
+        "Min-max heaps",
+        "Hash tables"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from priority-queue is one renamed dependency; its own 99 integration tests pass unmodified in CI, in debug and release and for every feature set",
+        "A flat 4-ary heap (a min-max heap for the double queue) of (priority, slot) nodes over a slot-indexed position array; each slot records its hash and table bucket, so a removal never probes or rehashes",
+        "Differential property tests against priority-queue 2.7.0 compare every return value and the full iteration order after each step; panic-safety tests and Miri run in CI",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster pop than priority-queue 2.7.0 at n = 1,000,000 (141 against 477 ns per pop)",
+          "value": "3.38x",
+          "source": "github.com/Avarok-Cybersecurity/heapdex/blob/d6b2dc7/bench/results/2026-12-23-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, u64 items, median of 5 processes)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "label": "faster push-then-pop mix than priority-queue 2.7.0 at n = 1,000,000 (105 against 318 ns per operation)",
+          "value": "3.02x",
+          "source": "github.com/Avarok-Cybersecurity/heapdex/blob/d6b2dc7/bench/results/2026-12-23-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, u64 items, median of 5 processes)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "label": "faster DoublePriorityQueue pop_max than priority-queue 2.7.0 at n = 1,000,000 (168 against 403 ns per pop)",
+          "value": "2.40x",
+          "source": "github.com/Avarok-Cybersecurity/heapdex/blob/d6b2dc7/bench/results/2026-12-23-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, u64 items, median of 5 processes)",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "sources": [
+        "heapdex-repo",
+        "heapdex-crates",
+        "github-api"
+      ]
     }
   ],
   "skills": {
@@ -1245,6 +1296,16 @@
       "title": "perennial on crates.io (0.1.0)",
       "url": "https://crates.io/crates/perennial",
       "retrieved": "2026-12-01"
+    },
+    "heapdex-repo": {
+      "title": "heapdex README, docs/design/05-bench.md and bench/results/2026-12-23-apple-m3-max.jsonl at commit d6b2dc7",
+      "url": "https://github.com/Avarok-Cybersecurity/heapdex",
+      "retrieved": "2026-12-23"
+    },
+    "heapdex-crates": {
+      "title": "heapdex on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/heapdex",
+      "retrieved": "2026-12-23"
     },
     "glance-repo": {
       "title": "glance README, docs/design/07-bench.md and bench/results/whole-2026-12-01.jsonl at commit fd8b5fd",
