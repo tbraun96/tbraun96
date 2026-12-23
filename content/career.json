@@ -785,10 +785,11 @@
       "category": "Open Source · Rust",
       "kind": "open-source",
       "role": "Author",
+      "url": "https://heic-rs.avarok.net",
       "repo": "https://github.com/tbraun96/heic-rs",
       "start": "2026-09",
       "end": "present",
-      "description": "A pure-Rust HEIC/HEIF image decoder with no libheif, no C toolchain and no unsafe code, published on crates.io.",
+      "description": "A pure-Rust HEIC/HEIF image decoder and, since 0.2.0, encoder, with no libheif, no C toolchain and no unsafe code, published on crates.io.",
       "technologies": [
         "Rust",
         "Image Codecs",
@@ -797,35 +798,43 @@
       "icon": "code",
       "highlights": [
         "No libheif, no C toolchain, no unsafe",
-        "Decodes the independent 512x512 tiles of a photograph in parallel, and converts colour in integer fixed point within one least significant bit of the f32 reference"
+        "Decodes the independent 512x512 tiles of a photograph in parallel, and converts colour in integer fixed point within one least significant bit of the f32 reference",
+        "Lossless encoding decodes back to exactly the input bytes; lossy encoding is HEVC Main 4:2:0 at a quality from 0 to 100, with large images split into 512x512 tiles and slices coded in parallel"
       ],
       "stats": [
         {
           "label": "crates.io downloads",
-          "value": "283,637",
+          "value": "650,335",
           "source": "crates.io/api/v1/crates/heic-rs",
-          "retrieved": "2026-11-23"
+          "retrieved": "2026-12-23"
         },
         {
-          "label": "faster than the AGPL heic crate on a 2048x1536 photo (1.77 ms against 7.58 ms)",
+          "label": "faster than the heic 0.1.6 crate on a 2048x1536 photo (1.77 ms against 7.58 ms)",
           "value": "4.28x",
           "source": "github.com/tbraun96/heic-rs/blob/621014b/benches/results.json (Apple M3 Max, best of nine)",
           "retrieved": "2026-11-23"
         },
         {
-          "label": "faster colour conversion after a fused fixed-point rewrite (21.97 ms to 2.24 ms)",
-          "value": "9.8x",
-          "source": "github.com/tbraun96/heic-rs/blob/621014b/benches/results.json (Apple M3 Max, best of nine)",
-          "retrieved": "2026-11-23"
+          "label": "faster lossless encoding than the fastest other pure-Rust encoder, heifer 1.9.0 (127 ms against 2,881 ms)",
+          "value": "22.7x",
+          "source": "github.com/tbraun96/heic-rs/blob/17bd700/README.md#encoding and bench/encode/results.jsonl (Apple M3 Max, Kodak suite of 24 images, median of five rounds after a warm-up)",
+          "retrieved": "2026-12-23"
         },
         {
-          "label": "from decoding a photo's 12 tiles in parallel (17.0 ms to 1.83 ms)",
+          "label": "faster lossless encoding than libheif with x265 1.23.7 at preset ultrafast (127 ms against 1,182 ms)",
           "value": "9.3x",
-          "source": "github.com/tbraun96/heic-rs/blob/621014b/benches/results.json (Apple M3 Max, best of nine)",
-          "retrieved": "2026-11-23"
+          "source": "github.com/tbraun96/heic-rs/blob/17bd700/README.md#encoding and bench/encode/results.jsonl (Apple M3 Max, Kodak suite of 24 images, median of five rounds after a warm-up)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "label": "faster lossy encoding than libheif with x265 1.23.7 at preset ultrafast, at matched quality (192 ms against 966 ms)",
+          "value": "5.0x",
+          "source": "github.com/tbraun96/heic-rs/blob/17bd700/README.md#encoding and bench/encode/results.jsonl (Apple M3 Max, Kodak suite of 24 images, median of five rounds after a warm-up)",
+          "retrieved": "2026-12-23"
         }
       ],
       "sources": [
+        "heic-rs-repo",
         "github-api",
         "crates-io"
       ]
@@ -944,7 +953,7 @@
       "repo": "https://github.com/Avarok-Cybersecurity/glance",
       "start": "2026-11",
       "end": "present",
-      "description": "An accessibility testing engine with the window.axe interface of axe-core 4.14.1: the same calls, options and results object for the 71 rules it implements. A collector reads the page once into a compact snapshot and the rules run over it in a no_std Rust core compiled to WebAssembly, embedded in one injectable script. Written clean-room from a specification of the public interface, W3C standards and black-box behaviour.",
+      "description": "An accessibility testing engine with the window.axe interface of axe-core 4.14.1: the same calls, options and results object for the 71 rules it implements. A collector reads the page once into a compact snapshot and the rules run over it in a no_std Rust core compiled to WebAssembly, embedded in one injectable script.",
       "technologies": [
         "Rust",
         "WebAssembly",
@@ -1212,15 +1221,20 @@
       "url": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys",
       "retrieved": "2026-11-23"
     },
+    "heic-rs-repo": {
+      "title": "heic-rs README and bench/encode/results.jsonl at commit 17bd700",
+      "url": "https://github.com/tbraun96/heic-rs",
+      "retrieved": "2026-12-23"
+    },
     "vortex-repo": {
       "title": "vortex README, docs/design/09-bench.md and bench/results/cores-t4.jsonl at commit 9965f9e",
       "url": "https://github.com/Avarok-Cybersecurity/vortex",
       "retrieved": "2026-11-28"
     },
     "vortex-npm": {
-      "title": "@avarok/vortex on npm (0.1.0, published 2026-11-28)",
+      "title": "@avarok/vortex on npm (0.1.1, published 2026-11-29)",
       "url": "https://www.npmjs.com/package/@avarok/vortex",
-      "retrieved": "2026-11-28"
+      "retrieved": "2026-12-23"
     },
     "perennial-repo": {
       "title": "perennial README, docs/design/06-bench.md and bench/results/2026-12-01-apple-m3-max.jsonl at commit dccad00",
