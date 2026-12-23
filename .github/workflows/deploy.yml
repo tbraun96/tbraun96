@@ -62,7 +62,7 @@ jobs:
         run: npm run check:readme
       - name: GeoHarness (deploy)
         id: geoharness
-        uses: Avarok-Cybersecurity/geoharness@68a54e1037a2a59357a30bf33eab11ef82a3ad9e # main (live poll reads what the check reads, PR #18; Lighthouse performance 99, PR #17)
+        uses: Avarok-Cybersecurity/geoharness@19fab449203736796f1b25e43f217ff40d3efbfb # main (the live check waits until the new build holds for 3 rounds, PR #20)
         with:
           cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -134,7 +134,7 @@ jobs:
         run: npm run check:readme
       - name: GeoHarness (dry run, deploy false)
         id: geoharness
-        uses: Avarok-Cybersecurity/geoharness@68a54e1037a2a59357a30bf33eab11ef82a3ad9e # main (live poll reads what the check reads, PR #18; Lighthouse performance 99, PR #17)
+        uses: Avarok-Cybersecurity/geoharness@19fab449203736796f1b25e43f217ff40d3efbfb # main (the live check waits until the new build holds for 3 rounds, PR #20)
         with:
           site-path: .
           adapter: npm
