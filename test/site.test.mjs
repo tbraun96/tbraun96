@@ -8,7 +8,8 @@ import { readme } from '../build/readme.mjs';
 import { privacyProblems } from '../build/privacy.mjs';
 
 const career = await loadCareer();
-const content = compose(copy, career);
+const city = { live_stats: 'https://city.example' }; // the field compose() reads from avarok-map's projects.json
+const content = compose(copy, career, city);
 const html = page(content, { css: '', signatureSvg: '<svg class="signature"></svg>', year: 2026 });
 const text = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'");
 
@@ -66,4 +67,9 @@ test('the README lists the roles with their dates and the linked projects', () =
   assert.doesNotMatch(md, /, Ansys —/);
   assert.match(md, /\[\*\*LatticeDB\*\*\]\(https:\/\/avarok-cybersecurity.github.io\/lattice-db\/\)/);
   assert.doesNotMatch(md, /Rust Neural Network Engine/);
+});
+
+test('the projects section links to the live stats site from avarok-map', () => {
+  assert.match(html, /<a href="https:\/\/city\.example"[^>]*>[\s\S]*?Live stats for every project<\/a>/);
+  assert.throws(() => compose(copy, career, {}), /live_stats/);
 });

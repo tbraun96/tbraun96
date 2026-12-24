@@ -7,6 +7,7 @@ import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import * as copy from '../content/profile.mjs';
 import { loadCareer } from './career.mjs';
+import { fetchPinnedCity } from './city.mjs';
 import { compose } from './compose.mjs';
 import { page } from './page.mjs';
 import { readme } from './readme.mjs';
@@ -35,7 +36,8 @@ async function scoredResume() {
 async function main() {
   const check = process.argv.includes('--check');
   const career = await loadCareer();
-  const content = compose(copy, career);
+  const pin = JSON.parse(await readFile(at('content/city-pin.json'), 'utf8'));
+  const content = compose(copy, career, await fetchPinnedCity(pin, fetch));
   const expected = readme(content, { repo: REPO });
   if (check) {
     const actual = await readFile(at('README.md'), 'utf8');

@@ -66,7 +66,7 @@ export function projects(x) {
     ${sectionHead(x, 'projects')}
     <div class="filters" role="group" aria-label="Filter projects" hidden>${filters}</div>
     <ul class="grid grid-2 projects" role="list">${x.items.map(project).join('')}</ul>
-    <p class="center">${link(x.sourceLink.href, `${icon('github', 'icon icon-inline')}${esc(x.sourceLink.label)}`, { cls: 'btn btn-ghost' })}</p>
+    <p class="center">${link(x.liveStats.href, `${icon('network', 'icon icon-inline')}${esc(x.liveStats.label)}`, { cls: 'btn btn-primary' })} ${link(x.sourceLink.href, `${icon('github', 'icon icon-inline')}${esc(x.sourceLink.label)}`, { cls: 'btn btn-ghost' })}</p>
   </div>
 </section>`;
 }
