@@ -1253,6 +1253,57 @@
       ]
     },
     {
+      "id": "contourist",
+      "name": "contourist",
+      "category": "Open Source · JavaScript · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://contourist.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/contourist",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the potrace 2.1 npm package: bitmap to SVG tracing with the same functions, classes, options, callbacks and byte-identical SVG, written independently with a tracer in Rust compiled to WebAssembly. potrace's own test suite passes unmodified against it.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "JavaScript",
+        "Node.js",
+        "Bézier curve fitting",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from potrace is one require (require('@avarok/contourist')); potrace 2.1.8's 42-test suite passes unmodified in CI",
+        "Byte-identical SVG on 1,258 recorded behaviours and 13,000 random images, down to the last bit of every control point",
+        "One call into WebAssembly per image over the decoded pixels, with no native build step; posterize computes every layer from one histogram",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than potrace 2.1.8 tracing real images end to end on one thread (38.9 against 85.4 ms per image), with identical SVG",
+          "value": "2.2x",
+          "source": "github.com/Avarok-Cybersecurity/contourist/blob/00d6fb7/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Node 22.23.2, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "faster than potrace 2.1.8 at posterizing with 4 steps (105 against 871 ms per image)",
+          "value": "8.3x",
+          "source": "github.com/Avarok-Cybersecurity/contourist/blob/00d6fb7/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Node 22.23.2, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "faster than potrace 2.1.8 end to end with 16 worker threads (109 against 344 ms per image)",
+          "value": "3.1x",
+          "source": "github.com/Avarok-Cybersecurity/contourist/blob/00d6fb7/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Node 22.23.2, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "contourist-repo",
+        "github-api"
+      ]
+    },
+    {
       "id": "zstd-rs",
       "name": "zstd-rs",
       "category": "Open Source · Rust",
@@ -1627,6 +1678,11 @@
     "scribal-repo": {
       "title": "scribal README, docs/design/05-bench.md and bench/results/2026-12-24-apple-m3-max.jsonl at commit baa78b4",
       "url": "https://github.com/Avarok-Cybersecurity/scribal",
+      "retrieved": "2026-12-24"
+    },
+    "contourist-repo": {
+      "title": "contourist README, docs/design/05-bench.md and bench/results/2026-12-24-apple-m3-max.jsonl at commit 00d6fb7",
+      "url": "https://github.com/Avarok-Cybersecurity/contourist",
       "retrieved": "2026-12-24"
     },
     "glance-repo": {
