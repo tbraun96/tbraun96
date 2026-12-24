@@ -1099,6 +1099,59 @@
       ]
     },
     {
+      "id": "leafmark",
+      "name": "leafmark",
+      "category": "Open Source · Python & Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://leafmark.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/leafmark",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A pure-Rust PDF to Markdown and text extractor for LLM pipelines and a drop-in for pymupdf4llm 2.3's classic to_markdown and PyMuPDF 2.3's get_text, shipped as a Python wheel, a Rust crate and a WebAssembly package, written independently from a behavioural specification and ISO 32000 with no MuPDF code and no unsafe code.",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PyO3",
+        "WebAssembly",
+        "PDF (ISO 32000)",
+        "no_std",
+        "Parallel algorithms"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from pymupdf4llm is one changed import: the same to_markdown signature, defaults, page_chunks records and errors, checked by differential tests against pymupdf4llm 2.3 and PyMuPDF 2.3 in CI",
+        "The whole conversion runs in Rust over one zero-copy buffer, with fonts parsed once per document and pages converted in parallel; output is byte-identical for every thread count",
+        "Markdown fidelity is measured beside every speed number: 0.940 character similarity and 0.948 reading order against pymupdf4llm's classic engine over a 15-document corpus, gated in CI",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "ISO 32000-1 (756 pages) to Markdown against pymupdf4llm 2.3's classic engine, one thread each (642 ms against 112.6 s)",
+          "value": "175x",
+          "source": "github.com/Avarok-Cybersecurity/leafmark/blob/45b7a37/bench/results/v0.1.0.jsonl and docs/design/06-bench.md (Apple M3 Max, Python 3.12, median of 5 fresh processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "GPT-3 paper (75 pages) to Markdown against pymupdf4llm 2.3's classic engine, one thread each (22.6 ms against 7.56 s)",
+          "value": "334x",
+          "source": "github.com/Avarok-Cybersecurity/leafmark/blob/45b7a37/bench/results/v0.1.0.jsonl and docs/design/06-bench.md (Apple M3 Max, Python 3.12, median of 5 fresh processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "get_text(\"text\") on every page of ISO 32000-1 against PyMuPDF 2.3, one thread each (238 ms against 2.04 s)",
+          "value": "8.5x",
+          "source": "github.com/Avarok-Cybersecurity/leafmark/blob/45b7a37/bench/results/v0.1.0.jsonl and docs/design/06-bench.md (Apple M3 Max, Python 3.12, median of 5 fresh processes)",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "leafmark-repo",
+        "leafmark-pypi",
+        "github-api"
+      ]
+    },
+    {
       "id": "tinto",
       "name": "tinto",
       "category": "Open Source · Rust",
@@ -1488,6 +1541,16 @@
       "title": "swath on crates.io (0.1.0)",
       "url": "https://crates.io/crates/swath",
       "retrieved": "2026-12-23"
+    },
+    "leafmark-repo": {
+      "title": "leafmark README, docs/design/06-bench.md and bench/results/v0.1.0.jsonl at commit 45b7a37",
+      "url": "https://github.com/Avarok-Cybersecurity/leafmark",
+      "retrieved": "2026-12-24"
+    },
+    "leafmark-pypi": {
+      "title": "leafmark on PyPI (0.1.0)",
+      "url": "https://pypi.org/project/leafmark/",
+      "retrieved": "2026-12-24"
     },
     "heapdex-repo": {
       "title": "heapdex README, docs/design/05-bench.md and bench/results/2026-12-23-apple-m3-max.jsonl at commit d6b2dc7",
