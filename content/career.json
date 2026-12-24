@@ -1202,6 +1202,57 @@
       ]
     },
     {
+      "id": "scribal",
+      "name": "scribal",
+      "category": "Open Source · Python · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://scribal.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/scribal",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the html2text 2025.4 Python package: HTML to Markdown-structured text with the same function, class, settings, command-line flags and output, written independently with a Rust core that releases the GIL. html2text's own test suite passes unmodified against it.",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PyO3",
+        "maturin",
+        "HTML parsing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from html2text is one import (import scribal as html2text); html2text 2025.4.15's 196-test suite passes unmodified in CI",
+        "Reproduces the 11 revisions of CPython's html.parser shipped from 3.9.0 to 3.15.3 and picks the running interpreter's, so output matches html2text on whichever Python runs it; 0 differences in 70,000 random documents on each of 18 interpreters",
+        "One call into Rust per document with the GIL released, so threads convert in parallel; reference links are linear instead of quadratic",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than html2text 2025.4.15 converting real Wikipedia articles on one thread (166 against 10.5 MB/s), with identical output",
+          "value": "15.8x",
+          "source": "github.com/Avarok-Cybersecurity/scribal/blob/baa78b4/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Python 3.13.3, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "faster than html2text 2025.4.15 on 16 threads (1,210 against 10.3 MB/s)",
+          "value": "117x",
+          "source": "github.com/Avarok-Cybersecurity/scribal/blob/baa78b4/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Python 3.13.3, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "faster than html2text 2025.4.15 on a page of 20,000 reference-style links (16 ms against 11 s)",
+          "value": "682x",
+          "source": "github.com/Avarok-Cybersecurity/scribal/blob/baa78b4/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Python 3.13.3, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "scribal-repo",
+        "github-api"
+      ]
+    },
+    {
       "id": "zstd-rs",
       "name": "zstd-rs",
       "category": "Open Source · Rust",
@@ -1570,6 +1621,11 @@
     "tinto-crates": {
       "title": "tinto on crates.io (0.1.0)",
       "url": "https://crates.io/crates/tinto",
+      "retrieved": "2026-12-24"
+    },
+    "scribal-repo": {
+      "title": "scribal README, docs/design/05-bench.md and bench/results/2026-12-24-apple-m3-max.jsonl at commit baa78b4",
+      "url": "https://github.com/Avarok-Cybersecurity/scribal",
       "retrieved": "2026-12-24"
     },
     "glance-repo": {
