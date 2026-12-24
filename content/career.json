@@ -1069,27 +1069,27 @@
       "highlights": [
         "Decodes one JPEG on every core by speculative parallel Huffman decoding, byte-identical to a sequential decode, with DCT-domain downscaling for thumbnails and segment-parallel JPEG encoding",
         "Migrating from the libvips crate is one renamed dependency; 76 ops functions match the crate's signatures, option structs and error texts, checked against libvips by a recorded oracle and a live differential CI job",
-        "Measured honestly: on one thread libvips stays faster, and in the browser the wasm build trails wasm-vips warm while starting faster",
+        "Faster than libvips on one thread on all 18 benchmarked rows (1.17x to 2.21x, JPEG and PNG input), after integer JPEG codecs whose output is identical to libvips'; in the browser the wasm build trails wasm-vips warm while starting faster",
         "MIT OR Apache-2.0 licensed"
       ],
       "stats": [
         {
-          "label": "400 px thumbnail of a 5472×3648 JPEG against libvips 8.19.0 (9.84 ms against 62.3 ms)",
-          "value": "6.3x",
-          "source": "github.com/Avarok-Cybersecurity/swath/blob/2367c29/bench/results/2026-12-23-apple-m3-max.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, default threads, median of 5 processes)",
-          "retrieved": "2026-12-23"
+          "label": "400 px thumbnail of a 5472×3648 JPEG against libvips 8.19.0, one thread each (43.5 ms against 59.6 ms)",
+          "value": "1.37x",
+          "source": "github.com/Avarok-Cybersecurity/swath/blob/67fb761/bench/results/2026-12-24-apple-m3-max-1thread.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, VIPS_CONCURRENCY=1, median of 5 processes)",
+          "retrieved": "2026-12-24"
         },
         {
-          "label": "libvips' benchmark shape (crop, shrink, sharpen, JPEG save) on the same image against libvips 8.19.0 (34.5 ms against 109 ms)",
-          "value": "3.2x",
-          "source": "github.com/Avarok-Cybersecurity/swath/blob/2367c29/bench/results/2026-12-23-apple-m3-max.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, default threads, median of 5 processes)",
-          "retrieved": "2026-12-23"
+          "label": "400 px thumbnail of the same image against libvips 8.19.0 with default threads (7.66 ms against 60.1 ms)",
+          "value": "7.8x",
+          "source": "github.com/Avarok-Cybersecurity/swath/blob/67fb761/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, default threads, median of 5 processes)",
+          "retrieved": "2026-12-24"
         },
         {
-          "label": "400 px thumbnail of the same image against fast_image_resize 6.2 with image 0.25 (9.84 ms against 78.7 ms)",
-          "value": "8.0x",
-          "source": "github.com/Avarok-Cybersecurity/swath/blob/2367c29/bench/results/2026-12-23-apple-m3-max.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, default threads, median of 5 processes)",
-          "retrieved": "2026-12-23"
+          "label": "libvips' benchmark shape (crop, shrink, sharpen, JPEG save) on the same image against libvips 8.19.0 with default threads (16.8 ms against 109 ms)",
+          "value": "6.5x",
+          "source": "github.com/Avarok-Cybersecurity/swath/blob/67fb761/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/06-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, default threads, median of 5 processes)",
+          "retrieved": "2026-12-24"
         }
       ],
       "sources": [
