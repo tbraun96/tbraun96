@@ -1047,6 +1047,57 @@
       ]
     },
     {
+      "id": "figtrim",
+      "name": "figtrim",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://figtrim.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/figtrim",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the dtoa-short Rust crate, which CSS engines use to serialise numbers: f32 with 6 significant digits and f64 with 15, with output identical to dtoa-short on every one of the 4,294,967,296 f32 values, written independently from a clean-room specification with no unsafe code and no dependencies. dtoa-short's own tests pass unmodified against it.",
+      "technologies": [
+        "Rust",
+        "no_std",
+        "Grisu2",
+        "Floating-point formatting",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from dtoa-short 0.4 is one renamed dependency; the 0.3.5 API that cssparser uses is in figtrim::v0_3, and dtoa-short's own tests run unmodified in CI",
+        "Grisu2 digits generated only as far as half-up rounding can see, rounded as an integer and laid out in one pass, instead of printing the shortest form and rounding the text",
+        "Every f32 bit pattern is compared with dtoa-short 0.4.0 and 0.3.5 in CI, plus 200 million random and about 7 million targeted f64 values",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than dtoa-short 0.4.0 on random f32 values (40.5 against 86.4 ns per value)",
+          "value": "2.13x",
+          "source": "github.com/Avarok-Cybersecurity/figtrim/blob/57a1fda/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, single thread, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "faster than dtoa-short 0.4.0 on random f64 values (47.9 against 102 ns per value)",
+          "value": "2.12x",
+          "source": "github.com/Avarok-Cybersecurity/figtrim/blob/57a1fda/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, single thread, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "faster than dtoa-short 0.4.0 on f64 CSS-like values k/3 (17.2 against 51.5 ns per value)",
+          "value": "3.00x",
+          "source": "github.com/Avarok-Cybersecurity/figtrim/blob/57a1fda/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, rustc 1.100.1, single thread, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "figtrim-repo",
+        "figtrim-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "swath",
       "name": "swath",
       "category": "Open Source · Rust",
@@ -1664,6 +1715,16 @@
       "title": "heapdex on crates.io (0.1.0)",
       "url": "https://crates.io/crates/heapdex",
       "retrieved": "2026-12-23"
+    },
+    "figtrim-repo": {
+      "title": "figtrim README, docs/design/05-bench.md and bench/results/2026-12-24-apple-m3-max.jsonl at commit 57a1fda",
+      "url": "https://github.com/Avarok-Cybersecurity/figtrim",
+      "retrieved": "2026-12-24"
+    },
+    "figtrim-crates": {
+      "title": "figtrim on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/figtrim",
+      "retrieved": "2026-12-24"
     },
     "tinto-repo": {
       "title": "tinto README, docs/design/05-bench.md and bench/results/2026-12-24-apple-m3-max.jsonl at commit 0b8db3d",
