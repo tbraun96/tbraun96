@@ -54,6 +54,8 @@ export const sections = {
       { name: 'Developer Tools', match: 'Developer Tools' },
     ],
     sourceLink: { label: 'View Rust Source Code on GitHub', href: 'https://github.com/Avarok-Cybersecurity' },
+    // The address comes from avarok-map (content/city-pin.json), not from here.
+    liveStatsLabel: 'Live stats for every project',
   },
 };
 

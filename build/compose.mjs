@@ -3,7 +3,9 @@
 
 import { reverseChronological } from './dates.mjs';
 
-export function compose(copy, career) {
+/** city: avarok-map's projects.json at the pinned commit (build/city.mjs). */
+export function compose(copy, career, city) {
+  if (typeof city?.live_stats !== 'string' || !city.live_stats.startsWith('https://')) throw new Error('avarok-map projects.json has no https live_stats link');
   const { person } = career;
   return {
     site: copy.site,
@@ -21,7 +23,7 @@ export function compose(copy, career) {
     experience: { ...copy.sections.experience, roles: reverseChronological(career.experience), patent: career.patent },
     education: { ...copy.sections.education, entries: career.education },
     skills: { ...copy.sections.skills, groups: career.skills.groups, areas: career.skills.areas },
-    projects: { ...copy.sections.projects, items: career.projects },
+    projects: { ...copy.sections.projects, items: career.projects, liveStats: { label: copy.sections.projects.liveStatsLabel, href: city.live_stats } },
     contact: copy.contact,
   };
 }

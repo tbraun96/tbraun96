@@ -58,6 +58,8 @@ jobs:
         env:
           RESUME_PDF: ${{ steps.atsgate.outputs.resume-pdf }}
         run: echo "RESUME_PDF=$RESUME_PDF" >> "$GITHUB_ENV"
+      - name: Avarok projects agree with avarok-map at the pinned commit
+        run: npm run check:city
       - name: README.md is generated from content/
         run: npm run check:readme
       - name: GeoHarness (deploy)
@@ -130,6 +132,8 @@ jobs:
         env:
           RESUME_PDF: ${{ steps.atsgate.outputs.resume-pdf }}
         run: echo "RESUME_PDF=$RESUME_PDF" >> "$GITHUB_ENV"
+      - name: Avarok projects agree with avarok-map at the pinned commit
+        run: npm run check:city
       - name: README.md is generated from content/
         run: npm run check:readme
       - name: GeoHarness (dry run, deploy false)

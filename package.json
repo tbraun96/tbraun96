@@ -9,6 +9,7 @@
   "scripts": {
     "build": "node build/build.mjs",
     "check:readme": "node build/build.mjs --check",
+    "check:city": "node build/check-city.mjs",
     "test": "node --test \"test/*.test.mjs\"",
     "resume": "sh resume/local.sh"
   },
