@@ -73,3 +73,8 @@ test('the projects section links to the live stats site from avarok-map', () => 
   assert.match(html, /<a href="https:\/\/city\.example"[^>]*>[\s\S]*?Live stats for every project<\/a>/);
   assert.throws(() => compose(copy, career, {}), /live_stats/);
 });
+
+test('no live-stats link while avarok-map has not published one', () => {
+  const none = page(compose(copy, career, { live_stats: null }), { css: '', signatureSvg: '<svg class="signature"></svg>', year: 2026 });
+  assert.ok(!none.includes('Live stats for every project'));
+});
