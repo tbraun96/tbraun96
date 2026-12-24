@@ -1047,6 +1047,57 @@
       ]
     },
     {
+      "id": "hueline",
+      "name": "hueline",
+      "category": "Open Source · Python · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://hueline.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/hueline",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the ansi2html 1.9.5 Python package: terminal output with ANSI colour codes to HTML or LaTeX, with the same converter class, eleven options, modules, command-line flags and byte-identical output, written independently from a clean-room specification with a Rust core that releases the GIL. ansi2html's own test suite passes unmodified against it.",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PyO3",
+        "maturin",
+        "ANSI escape sequences",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from ansi2html is one import (from hueline import Ansi2HTMLConverter); ansi2html 1.9.5's 41-test suite passes unmodified in CI on Python 3.10 to 3.14",
+        "Proven against 1,209 recorded behaviours, 209 command-line cases and differential tests against ansi2html on five interpreters, plus property tests and fuzzing",
+        "One pass over the input into one buffer, with the 1,101-rule style sheet built once and the GIL released, so threads convert in parallel",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than ansi2html 1.9.5 converting a 1 MB coloured log on one thread (240 against 6.49 MB/s), with identical output",
+          "value": "37.0x",
+          "source": "github.com/Avarok-Cybersecurity/hueline/blob/7c867ee/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Python 3.13.3, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "faster than ansi2html 1.9.5 on 1,000 short lines converted one call at a time (1.14 against 18.9 µs per line)",
+          "value": "16.5x",
+          "source": "github.com/Avarok-Cybersecurity/hueline/blob/7c867ee/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Python 3.13.3, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "label": "faster than ansi2html 1.9.5 on 4 threads (821 against 5.82 MB/s)",
+          "value": "141x",
+          "source": "github.com/Avarok-Cybersecurity/hueline/blob/7c867ee/bench/results/2026-12-24-apple-m3-max.jsonl and docs/design/05-bench.md (Apple M3 Max, 64 GB, Python 3.13.3, median of 5 processes)",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "hueline-repo",
+        "github-api"
+      ]
+    },
+    {
       "id": "figtrim",
       "name": "figtrim",
       "category": "Open Source · Rust",
@@ -1725,6 +1776,11 @@
     "figtrim-crates": {
       "title": "figtrim on crates.io (0.1.0)",
       "url": "https://crates.io/crates/figtrim",
+      "retrieved": "2026-12-24"
+    },
+    "hueline-repo": {
+      "title": "hueline README, docs/design/05-bench.md and bench/results/2026-12-24-apple-m3-max.jsonl at commit 7c867ee",
+      "url": "https://github.com/Avarok-Cybersecurity/hueline",
       "retrieved": "2026-12-24"
     },
     "tinto-repo": {
