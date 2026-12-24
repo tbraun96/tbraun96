@@ -41,7 +41,7 @@ AI inference innovator and Rust expert. Co-Founder of Atlas Cybernetics and crea
 | [**scribal**](https://scribal.avarok.net) | A drop-in replacement for the html2text 2025.4 Python package: HTML to Markdown-structured text with the same function, class, settings, command-line flags and output, written independently with a Rust core that releases the GIL. | Rust · Python · PyO3 |
 | [**contourist**](https://contourist.avarok.net) | A drop-in replacement for the potrace 2.1 npm package: bitmap to SVG tracing with the same functions, classes, options, callbacks and byte-identical SVG, written independently with a tracer in Rust compiled to WebAssembly. | Rust · WebAssembly · JavaScript |
 | [**zstd-rs**](https://zstd-rs.avarok.net) | A pure-Rust Zstandard (RFC 8878) compressor and decompressor with dictionary support: no\_std, with no C and no unsafe code, it builds for wasm32-unknown-unknown into a module with zero imports and interoperates with the reference C zstd in both directions. | Rust · no\_std · WebAssembly |
-| [**rsadb**](https://github.com/tbraun96/rsadb) | A pure-Rust Android Debug Bridge (ADB) client that talks to adbd on the phone directly over USB or TCP, with no adb binary, no adb server, no libusb and no C toolchain, published on crates.io as a library and a CLI. | Rust · Tokio · USB |
+| [**rsadb**](https://rsadb.avarok.net) | A pure-Rust Android Debug Bridge (ADB) client that talks to adbd on the phone directly over USB or TCP, with no adb binary, no adb server, no libusb and no C toolchain, published on crates.io as a library and a CLI. | Rust · Tokio · USB |
 
 ## Experience
 
