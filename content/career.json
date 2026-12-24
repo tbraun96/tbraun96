@@ -1097,6 +1097,86 @@
         "swath-crates",
         "github-api"
       ]
+    },
+    {
+      "id": "zstd-rs",
+      "name": "zstd-rs",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "repo": "https://github.com/Avarok-Cybersecurity/zstd-rs",
+      "start": "2026-09",
+      "end": "present",
+      "description": "A pure-Rust Zstandard (RFC 8878) compressor and decompressor with dictionary support: no_std, with no C and no unsafe code, it builds for wasm32-unknown-unknown into a module with zero imports and interoperates with the reference C zstd in both directions.",
+      "technologies": [
+        "Rust",
+        "no_std",
+        "WebAssembly",
+        "Zstandard (RFC 8878)",
+        "Compression"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Implements the reference level table from -7 to 22 (fast, dfast, greedy, lazy, lazy2 and an optimal parser), with compression ratio within about 1% of C at the same level",
+        "Its frames decode with the reference C zstd and C's frames decode with it, tested from 0 bytes to 3 MB with and without dictionaries; the official golden vectors pass and three cargo-fuzz targets run",
+        "Loads zstd-format (ZDICT) and raw-content dictionaries; malformed input returns an error and never panics, and every decode takes a caller-supplied output cap",
+        "Measured honestly: against the C library at the same level, large frames are 1.5-2.3x slower to compress and about 1.6x slower to decode",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster level-1 compression than ruzstd's only level on a corpus of real messaging traffic, with a better ratio on every class",
+          "value": "2.8-7x",
+          "source": "github.com/Avarok-Cybersecurity/zstd-rs/blob/bac4c37/README.md#benchmarks (Apple M-series arm64, native, microseconds per frame)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "label": "faster decoding than ruzstd on identical frames (the C library's level-3 output)",
+          "value": "1.6-3x",
+          "source": "github.com/Avarok-Cybersecurity/zstd-rs/blob/bac4c37/README.md#benchmarks (Apple M-series arm64, native, microseconds per frame)",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "label": "wasm module with encoder and decoder, gzipped (164 KB uncompressed, zero imports)",
+          "value": "64 KB",
+          "source": "github.com/Avarok-Cybersecurity/zstd-rs/blob/bac4c37/README.md#summary",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "sources": [
+        "zstd-rs-repo",
+        "zstd-rs-crates"
+      ]
+    },
+    {
+      "id": "rsadb",
+      "name": "rsadb",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "repo": "https://github.com/tbraun96/rsadb",
+      "start": "2026-09",
+      "end": "present",
+      "description": "A pure-Rust Android Debug Bridge (ADB) client that talks to adbd on the phone directly over USB or TCP, with no adb binary, no adb server, no libusb and no C toolchain, published on crates.io as a library and a CLI.",
+      "technologies": [
+        "Rust",
+        "Tokio",
+        "USB",
+        "Android Debug Bridge"
+      ],
+      "icon": "code",
+      "highlights": [
+        "RSA host-key authentication that reuses ~/.android/adbkey, encoded byte for byte as adb encodes adbkey.pub, so a phone that already trusts adb does not ask again",
+        "Shell v2 with stderr and exit codes, the sync: protocol (list, stat, pull, push), screencap, getprop and content queries behind one async Device API",
+        "USB through nusb (IOKit, usbfs, WinUSB) under #![forbid(unsafe_code)]; the host-client feature drives Google's adb server with the same API when another process holds the USB interface",
+        "Tested without hardware against an in-process device emulator that speaks the phone side of the protocol",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [],
+      "sources": [
+        "rsadb-repo",
+        "rsadb-crates"
+      ]
     }
   ],
   "skills": {
@@ -1377,6 +1457,26 @@
     "glance-npm": {
       "title": "@avarok/glance on npm (0.1.2, published 2026-12-23 with provenance)",
       "url": "https://www.npmjs.com/package/@avarok/glance",
+      "retrieved": "2026-12-23"
+    },
+    "zstd-rs-repo": {
+      "title": "zstd-rs README at commit bac4c37",
+      "url": "https://github.com/Avarok-Cybersecurity/zstd-rs",
+      "retrieved": "2026-12-23"
+    },
+    "zstd-rs-crates": {
+      "title": "zstd-rs on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/zstd-rs",
+      "retrieved": "2026-12-23"
+    },
+    "rsadb-repo": {
+      "title": "rsadb README at commit 414674a",
+      "url": "https://github.com/tbraun96/rsadb",
+      "retrieved": "2026-12-23"
+    },
+    "rsadb-crates": {
+      "title": "rsadb on crates.io (0.1.1)",
+      "url": "https://crates.io/crates/rsadb",
       "retrieved": "2026-12-23"
     }
   }
