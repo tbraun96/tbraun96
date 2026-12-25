@@ -1047,6 +1047,57 @@
       ]
     },
     {
+      "id": "vtgrid",
+      "name": "vtgrid",
+      "category": "Open Source · Python · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://vtgrid.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/vtgrid",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the pyte 0.8.2 Python package, an in-memory VT100/xterm terminal screen: the same Screen, HistoryScreen, Stream and ByteStream classes, sparse buffer, constants and calls to overridden handlers, written independently from a clean-room specification with a no_std Rust core that builds Python objects only when they are read. pyte's own test suite passes unmodified against it.",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PyO3",
+        "maturin",
+        "VT100/xterm escape sequences",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from pyte is one import (import vtgrid as pyte); pyte 0.8.2's suite (114 passed, 1 expected failure) passes unmodified in CI on Python 3.9 to 3.13",
+        "Proven against 2,192 recorded behaviours and differential tests against pyte on random input, including every self-call a tracing subclass sees, plus property tests and fuzzing",
+        "A fast native path when no handler is overridden and a correct slow path that calls Python overrides with pyte's arguments, in pyte's order",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than pyte 0.8.2 feeding a 1 MB terminal recording into an 80x24 Screen (17.3 against 1,207 ms), ending in the same screen",
+          "value": "70.0x",
+          "source": "github.com/Avarok-Cybersecurity/vtgrid/blob/deed768/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and README.md (GitHub-hosted runner, Intel Xeon Platinum 8370C, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "label": "faster than pyte 0.8.2 with HistoryScreen scrollback on the same recording (20.7 against 3,380 ms)",
+          "value": "163x",
+          "source": "github.com/Avarok-Cybersecurity/vtgrid/blob/deed768/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and README.md (GitHub-hosted runner, Intel Xeon Platinum 8370C, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "label": "faster than pyte 0.8.2 for a Screen subclass that overrides draw (220 against 1,210 ms)",
+          "value": "5.50x",
+          "source": "github.com/Avarok-Cybersecurity/vtgrid/blob/deed768/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and README.md (GitHub-hosted runner, Intel Xeon Platinum 8370C, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "sources": [
+        "vtgrid-repo",
+        "github-api"
+      ]
+    },
+    {
       "id": "spanwise",
       "name": "spanwise",
       "category": "Open Source · Python · Rust",
@@ -1832,6 +1883,11 @@
     "spanwise-repo": {
       "title": "spanwise README, docs/design/05-bench.md and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit d7bcfae",
       "url": "https://github.com/Avarok-Cybersecurity/spanwise",
+      "retrieved": "2026-12-25"
+    },
+    "vtgrid-repo": {
+      "title": "vtgrid README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit deed768",
+      "url": "https://github.com/Avarok-Cybersecurity/vtgrid",
       "retrieved": "2026-12-25"
     },
     "hueline-repo": {
