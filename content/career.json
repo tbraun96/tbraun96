@@ -1047,6 +1047,57 @@
       ]
     },
     {
+      "id": "geocrumb",
+      "name": "geocrumb",
+      "category": "Open Source · Python · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://geocrumb.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/geocrumb",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the geohash2 1.1 Python package, which encodes and decodes geohashes: the same encode, decode and decode_exactly, down to the decimal strings, exception types and messages, written independently from a clean-room specification with a no_std Rust core that finds a cell in one step and interleaves its bits.",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PyO3",
+        "maturin",
+        "Geohash",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from geohash2 is one import (import geocrumb as geohash2)",
+        "Proven against 30,301 recorded calls and 60,000 random calls compared with geohash2 1.1 in CI, plus property tests and fuzzing",
+        "Rounds coordinates to text from exact integer arithmetic, and compares Decimal and Fraction input by exact value with a single comparison in Python",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than geohash2 1.1 encoding a point to 12 characters (122 ns against 10.3 µs per call)",
+          "value": "84.6x",
+          "source": "github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "label": "faster than geohash2 1.1 decoding 12 characters to text (334 ns against 10.6 µs per call)",
+          "value": "31.7x",
+          "source": "github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "label": "faster than geohash2 1.1 with Decimal coordinates, the smallest gain measured (2.94 against 34.2 µs per call)",
+          "value": "11.6x",
+          "source": "github.com/Avarok-Cybersecurity/geocrumb/blob/7a6ca05/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "sources": [
+        "geocrumb-repo",
+        "github-api"
+      ]
+    },
+    {
       "id": "vtgrid",
       "name": "vtgrid",
       "category": "Open Source · Python · Rust",
@@ -1883,6 +1934,11 @@
     "spanwise-repo": {
       "title": "spanwise README, docs/design/05-bench.md and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit d7bcfae",
       "url": "https://github.com/Avarok-Cybersecurity/spanwise",
+      "retrieved": "2026-12-25"
+    },
+    "geocrumb-repo": {
+      "title": "geocrumb README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit 7a6ca05",
+      "url": "https://github.com/Avarok-Cybersecurity/geocrumb",
       "retrieved": "2026-12-25"
     },
     "vtgrid-repo": {
