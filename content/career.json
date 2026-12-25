@@ -1047,6 +1047,57 @@
       ]
     },
     {
+      "id": "spanwise",
+      "name": "spanwise",
+      "category": "Open Source · Python · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://spanwise.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/spanwise",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the portion 2.6.4 Python package: intervals and interval dictionaries over any comparable values, with the same API, results, reprs, exceptions and subclass hooks, written independently from a clean-room specification with a no_std Rust core. portion's own test suite passes unmodified against it.",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PyO3",
+        "maturin",
+        "Interval arithmetic",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from portion is one import (import spanwise as P); portion 2.6.4's 246-test suite passes unmodified in CI on Python 3.10 to 3.14",
+        "Proven against 4,297 recorded behaviours, differential tests against portion on random int, float, date and string bounds, property tests and fuzzing",
+        "Sorted atomics with linear sweeps and binary search in Rust, native comparison of int and float bounds, and an indexed IntervalDict",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than portion 2.6.4 on 2,000 incremental unions (72.0 against 987 ms), with identical results",
+          "value": "13.7x",
+          "source": "github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and docs/design/05-bench.md (GitHub-hosted runner, Intel Xeon Platinum 8370C, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "label": "faster than portion 2.6.4 intersecting two 10,000-atomic intervals (3.26 against 165 ms)",
+          "value": "50.7x",
+          "source": "github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and docs/design/05-bench.md (GitHub-hosted runner, Intel Xeon Platinum 8370C, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "label": "faster than portion 2.6.4 on 10,000 IntervalDict lookups over 2,000 entries (3.70 ms against 13.14 s)",
+          "value": "3548x",
+          "source": "github.com/Avarok-Cybersecurity/spanwise/blob/d7bcfae/bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl and docs/design/05-bench.md (GitHub-hosted runner, Intel Xeon Platinum 8370C, 4 vCPUs, Python 3.13.18, median of 5 processes)",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "sources": [
+        "spanwise-repo",
+        "github-api"
+      ]
+    },
+    {
       "id": "hueline",
       "name": "hueline",
       "category": "Open Source · Python · Rust",
@@ -1777,6 +1828,11 @@
       "title": "figtrim on crates.io (0.1.0)",
       "url": "https://crates.io/crates/figtrim",
       "retrieved": "2026-12-24"
+    },
+    "spanwise-repo": {
+      "title": "spanwise README, docs/design/05-bench.md and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit d7bcfae",
+      "url": "https://github.com/Avarok-Cybersecurity/spanwise",
+      "retrieved": "2026-12-25"
     },
     "hueline-repo": {
       "title": "hueline README, docs/design/05-bench.md and bench/results/2026-12-24-apple-m3-max.jsonl at commit 7c867ee",
