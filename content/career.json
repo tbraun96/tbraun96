@@ -1098,6 +1098,58 @@
       ]
     },
     {
+      "id": "flintstack",
+      "name": "flintstack",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://flintstack.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/flintstack",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the inferno 0.12 Rust crate, which turns the output of perf, DTrace, xctrace and other profilers into interactive flame graphs: the same API, options and output, written independently from a clean-room specification, with whole lines and stacks looked up before they are parsed.",
+      "technologies": [
+        "Rust",
+        "SVG",
+        "JavaScript",
+        "Profiling",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from inferno is one line of Cargo.toml, with no source change",
+        "inferno's own 220 tests pass unmodified, and CI compares every byte of both libraries on random and damaged profiles",
+        "The tests of pprof, cargo-flamegraph and dua-cli end the same way with either library, checked in CI",
+        "No unsafe code and three dependencies; MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than inferno 0.12.8 from 81.1 MB of perf output to the finished SVG, 4 threads (132 against 416 ms)",
+          "value": "3.14x",
+          "source": "github.com/Avarok-Cybersecurity/flintstack/blob/574abbf/bench/results/2026-12-31-amd-epyc-7763-64-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 7763, 4 vCPUs, median of 5 processes)",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "label": "faster than inferno 0.12.8 drawing a graph from folded stacks (49.0 against 202 ms)",
+          "value": "4.12x",
+          "source": "github.com/Avarok-Cybersecurity/flintstack/blob/574abbf/bench/results/2026-12-31-amd-epyc-7763-64-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 7763, 4 vCPUs, median of 5 processes)",
+          "retrieved": "2026-12-31"
+        },
+        {
+          "label": "faster than inferno 0.12.8 merging recursion with 4 threads, the smallest gain measured (44.2 against 62.5 ms)",
+          "value": "1.41x",
+          "source": "github.com/Avarok-Cybersecurity/flintstack/blob/574abbf/bench/results/2026-12-31-amd-epyc-7763-64-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 7763, 4 vCPUs, median of 5 processes)",
+          "retrieved": "2026-12-31"
+        }
+      ],
+      "sources": [
+        "flintstack-repo",
+        "flintstack-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "vtgrid",
       "name": "vtgrid",
       "category": "Open Source · Python · Rust",
@@ -1940,6 +1992,16 @@
       "title": "geocrumb README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit 7a6ca05",
       "url": "https://github.com/Avarok-Cybersecurity/geocrumb",
       "retrieved": "2026-12-25"
+    },
+    "flintstack-repo": {
+      "title": "flintstack README and bench/results/2026-12-31-amd-epyc-7763-64-core-processor.jsonl at commit 574abbf",
+      "url": "https://github.com/Avarok-Cybersecurity/flintstack",
+      "retrieved": "2026-12-31"
+    },
+    "flintstack-crates": {
+      "title": "flintstack on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/flintstack",
+      "retrieved": "2026-12-31"
     },
     "vtgrid-repo": {
       "title": "vtgrid README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit deed768",
