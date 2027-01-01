@@ -1098,6 +1098,58 @@
       ]
     },
     {
+      "id": "leaptick",
+      "name": "leaptick",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://leaptick.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/leaptick",
+      "start": "2026-12",
+      "end": "present",
+      "description": "A drop-in replacement for the hifitime 4.3 Rust crate, which computes with epochs, durations and the time scales of science and satellite navigation: the same API and results to the nanosecond, written independently from a clean-room specification, without dependencies.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "GNSS",
+        "Time scales",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from hifitime is one line of Cargo.toml; serde support is asked for as a feature",
+        "hifitime's own 131 tests for its default features pass unmodified, and CI compares every nanosecond of both libraries on random and damaged input",
+        "The tests of seven projects that use hifitime end the same way with either library, checked in CI",
+        "No dependencies where hifitime has 19, no unsafe code, no_std; MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than hifitime 4.3.3 from the epoch of a satellite navigation record to its GPS week (13.0 against 203 ns)",
+          "value": "15.65x",
+          "source": "github.com/Avarok-Cybersecurity/leaptick/blob/764e744/bench/results/2027-01-01-amd-epyc-9v74-80-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, one core, median of 5 processes)",
+          "retrieved": "2027-01-01"
+        },
+        {
+          "label": "faster than hifitime 4.3.3 reading the epochs of a space station ephemeris (34.5 against 260 ns)",
+          "value": "7.54x",
+          "source": "github.com/Avarok-Cybersecurity/leaptick/blob/764e744/bench/results/2027-01-01-amd-epyc-9v74-80-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, one core, median of 5 processes)",
+          "retrieved": "2027-01-01"
+        },
+        {
+          "label": "faster than hifitime 4.3.3 finding the day of the week, the smallest gain measured (4.13 against 4.97 ns)",
+          "value": "1.20x",
+          "source": "github.com/Avarok-Cybersecurity/leaptick/blob/764e744/bench/results/2027-01-01-amd-epyc-9v74-80-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, one core, median of 5 processes)",
+          "retrieved": "2027-01-01"
+        }
+      ],
+      "sources": [
+        "leaptick-repo",
+        "leaptick-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "flintstack",
       "name": "flintstack",
       "category": "Open Source · Rust",
@@ -1992,6 +2044,16 @@
       "title": "geocrumb README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit 7a6ca05",
       "url": "https://github.com/Avarok-Cybersecurity/geocrumb",
       "retrieved": "2026-12-25"
+    },
+    "leaptick-repo": {
+      "title": "leaptick README and bench/results/2027-01-01-amd-epyc-9v74-80-core-processor.jsonl at commit 764e744",
+      "url": "https://github.com/Avarok-Cybersecurity/leaptick",
+      "retrieved": "2027-01-01"
+    },
+    "leaptick-crates": {
+      "title": "leaptick on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/leaptick",
+      "retrieved": "2027-01-01"
     },
     "flintstack-repo": {
       "title": "flintstack README and bench/results/2026-12-31-amd-epyc-7763-64-core-processor.jsonl at commit 574abbf",
