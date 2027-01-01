@@ -809,28 +809,28 @@
           "retrieved": "2026-12-23"
         },
         {
-          "label": "faster than the heic 0.1.6 crate on a 2048x1536 photo (1.77 ms against 7.58 ms)",
-          "value": "4.28x",
-          "source": "github.com/tbraun96/heic-rs/blob/621014b/benches/results.json (Apple M3 Max, best of nine)",
-          "retrieved": "2026-11-23"
+          "label": "faster than libheif-js 1.23.7 in Chromium on a 2048x1536 photo (29.1 ms against 69.0 ms)",
+          "value": "2.4x",
+          "source": "github.com/tbraun96/heic-rs/blob/6d786a2/docs/BENCHMARKS.md#in-the-browser (GitHub runner, median of nine runs)",
+          "retrieved": "2027-01-01"
         },
         {
-          "label": "faster lossless encoding than the fastest other pure-Rust encoder, heifer 1.9.0 (127 ms against 2,881 ms)",
-          "value": "22.7x",
-          "source": "github.com/tbraun96/heic-rs/blob/17bd700/README.md#encoding and bench/encode/results.jsonl (Apple M3 Max, Kodak suite of 24 images, median of five rounds after a warm-up)",
-          "retrieved": "2026-12-23"
+          "label": "faster lossy encoding than heifer 1.12.1, a pure-Rust encoder, at matched quality (495 ms against 1,245 ms)",
+          "value": "2.5x",
+          "source": "github.com/tbraun96/heic-rs/blob/6d786a2/docs/BENCHMARKS.md#encoding (GitHub runner, x86-64, four threads, Kodak suite of 24 images, median of five rounds after a warm-up)",
+          "retrieved": "2027-01-01"
         },
         {
-          "label": "faster lossless encoding than libheif with x265 1.23.7 at preset ultrafast (127 ms against 1,182 ms)",
-          "value": "9.3x",
-          "source": "github.com/tbraun96/heic-rs/blob/17bd700/README.md#encoding and bench/encode/results.jsonl (Apple M3 Max, Kodak suite of 24 images, median of five rounds after a warm-up)",
-          "retrieved": "2026-12-23"
+          "label": "faster lossy encoding than libheif 1.21.2 with x265 4.1 at preset ultrafast, at matched quality (495 ms against 924 ms)",
+          "value": "1.9x",
+          "source": "github.com/tbraun96/heic-rs/blob/6d786a2/docs/BENCHMARKS.md#encoding (GitHub runner, x86-64, four threads, Kodak suite of 24 images, median of five rounds after a warm-up)",
+          "retrieved": "2027-01-01"
         },
         {
-          "label": "faster lossy encoding than libheif with x265 1.23.7 at preset ultrafast, at matched quality (192 ms against 966 ms)",
-          "value": "5.0x",
-          "source": "github.com/tbraun96/heic-rs/blob/17bd700/README.md#encoding and bench/encode/results.jsonl (Apple M3 Max, Kodak suite of 24 images, median of five rounds after a warm-up)",
-          "retrieved": "2026-12-23"
+          "label": "faster lossless encoding than libheif 1.21.2 with x265 4.1 at preset ultrafast (444 ms against 1,775 ms)",
+          "value": "4.0x",
+          "source": "github.com/tbraun96/heic-rs/blob/6d786a2/docs/BENCHMARKS.md#encoding (GitHub runner, x86-64, four threads, Kodak suite of 24 images, median of five rounds after a warm-up)",
+          "retrieved": "2027-01-01"
         }
       ],
       "sources": [
