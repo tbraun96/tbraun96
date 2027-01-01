@@ -1098,6 +1098,53 @@
       ]
     },
     {
+      "id": "mailslit",
+      "name": "mailslit",
+      "category": "Open Source · Python · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://mailslit.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/mailslit",
+      "start": "2026-12",
+      "end": "present",
+      "description": "Reads Outlook .msg files in Python and Rust: people, dates, text, the HTML inside RTF, attachments and embedded messages, under the names and with the values of extract-msg 0.60.2. Written independently from Microsoft's format specifications and recorded behaviour. It only reads.",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PyO3",
+        "WebAssembly",
+        "no_std",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "For programs that read, migrating from extract-msg is one import (import mailslit as extract_msg)",
+        "No other Python packages are installed; extract-msg brings 21",
+        "About 92,000 values of 181 public mails are compared with extract-msg in CI, and every difference is documented",
+        "No unsafe code, limits for size and depth, two fuzz targets on every change",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than extract-msg 0.60.2 on 153 public test mails (129 ms against 35.9 s)",
+          "value": "279x",
+          "source": "github.com/Avarok-Cybersecurity/mailslit/blob/9a0e89a/bench/results/2027-01-01-amd-epyc-7763-64-core-processor.jsonl and docs/design/05-bench.md (AMD EPYC 7763, 4 vCPUs, Python 3.12.16, median of 5 processes)",
+          "retrieved": "2027-01-01"
+        },
+        {
+          "label": "faster on the mail that gains least, a large signed one",
+          "value": "1.44x",
+          "source": "github.com/Avarok-Cybersecurity/mailslit/blob/9a0e89a/bench/results/2027-01-01-amd-epyc-7763-64-core-processor.jsonl and docs/design/05-bench.md (AMD EPYC 7763, 4 vCPUs, Python 3.12.16, median of 5 processes)",
+          "retrieved": "2027-01-01"
+        }
+      ],
+      "sources": [
+        "mailslit-repo",
+        "github-api"
+      ]
+    },
+    {
       "id": "leaptick",
       "name": "leaptick",
       "category": "Open Source · Rust",
@@ -2124,6 +2171,11 @@
       "title": "rsadb on crates.io (0.1.1)",
       "url": "https://crates.io/crates/rsadb",
       "retrieved": "2026-12-23"
+    },
+    "mailslit-repo": {
+      "title": "Avarok-Cybersecurity/mailslit on GitHub",
+      "url": "https://github.com/Avarok-Cybersecurity/mailslit",
+      "retrieved": "2027-01-01"
     }
   }
 }
