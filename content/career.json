@@ -1246,6 +1246,53 @@
       ]
     },
     {
+      "id": "billhook",
+      "name": "billhook",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://billhook.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/billhook",
+      "start": "2027-01",
+      "end": "present",
+      "description": "Removes the edges of a Graphviz DOT graph that longer paths already imply, the job of Graphviz's tred, and leaves comments, layout and attributes as they were. A command-line program and a Rust library with a DOT reader and writer, written independently from a specification of observed behaviour.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "no_std",
+        "Graph algorithms",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Cuts the edge out of the text instead of printing the graph anew, so a diff shows only the line that went",
+        "210,000 random graphs without a cycle give the same result as tred 16.1.2, and CI compares 50,000 more on every change",
+        "Edges inside a cycle stay, so the result does not depend on the order of the file; tred removes some of them",
+        "No dependencies and no unsafe code; runs in WebAssembly",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than tred 16.1.2 on the commit graph of Git 2.47.0, with 94,458 edges (129 ms against 221 s)",
+          "value": "1716x",
+          "source": "github.com/Avarok-Cybersecurity/billhook/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-7763-64-core-processor.jsonl and docs/design/05-bench.md (AMD EPYC 7763, GitHub-hosted runner)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster on the Cargo packages of Rust 1.83, the weakest result (7.15 ms against 13.5 ms)",
+          "value": "1.88x",
+          "source": "github.com/Avarok-Cybersecurity/billhook/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-7763-64-core-processor.jsonl and docs/design/05-bench.md (AMD EPYC 7763, GitHub-hosted runner)",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "sources": [
+        "billhook-repo",
+        "billhook-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "jsontint",
       "name": "jsontint",
       "category": "Open Source · Rust",
@@ -2294,6 +2341,16 @@
     "uasift-crates": {
       "title": "uasift on crates.io (0.1.0)",
       "url": "https://crates.io/crates/uasift",
+      "retrieved": "2027-01-02"
+    },
+    "billhook-repo": {
+      "title": "billhook README and bench/results/2027-01-02-amd-epyc-7763-64-core-processor.jsonl at commit 18f40ae",
+      "url": "https://github.com/Avarok-Cybersecurity/billhook",
+      "retrieved": "2027-01-02"
+    },
+    "billhook-crates": {
+      "title": "billhook on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/billhook",
       "retrieved": "2027-01-02"
     },
     "jsontint-repo": {
