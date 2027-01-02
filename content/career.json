@@ -1246,6 +1246,53 @@
       ]
     },
     {
+      "id": "abacist",
+      "name": "abacist",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://abacist.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/abacist",
+      "start": "2027-01",
+      "end": "present",
+      "description": "Evaluates formulas with numbers, strings, variables and functions in Rust: a drop-in replacement for evalexpr 11.3.1, the last release of that crate under the MIT licence. A formula becomes a flat list of steps, and nothing recurses over it.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "no_std",
+        "Parsing",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migration is one line of Cargo.toml; evalexpr 11.3.1's own 48 tests pass unmodified",
+        "500,000 random formulas give the same trees, values and error texts as evalexpr 11.3.1, compared in CI on every change",
+        "Nesting, length and memory of a formula are bounded, so a formula from a stranger does not end the process",
+        "No dependencies and no unsafe code; runs in WebAssembly",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than evalexpr 11.3.1 filtering a USGS catalog of earthquakes with one compiled formula (101 ns against 457 ns per row; 212 ns without a code change)",
+          "value": "4.53x",
+          "source": "github.com/Avarok-Cybersecurity/abacist/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v45-96-core-processor.jsonl and docs/design/05-bench.md (AMD EPYC 9V45, GitHub-hosted runner, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster at only building a tree, the weakest result (579 ns against 878 ns)",
+          "value": "1.52x",
+          "source": "github.com/Avarok-Cybersecurity/abacist/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v45-96-core-processor.jsonl and docs/design/05-bench.md (AMD EPYC 9V45, GitHub-hosted runner, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "sources": [
+        "abacist-repo",
+        "abacist-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "billhook",
       "name": "billhook",
       "category": "Open Source · Rust",
@@ -2341,6 +2388,16 @@
     "uasift-crates": {
       "title": "uasift on crates.io (0.1.0)",
       "url": "https://crates.io/crates/uasift",
+      "retrieved": "2027-01-02"
+    },
+    "abacist-repo": {
+      "title": "abacist README and bench/results/2027-01-02-amd-epyc-9v45-96-core-processor.jsonl at v0.1.0",
+      "url": "https://github.com/Avarok-Cybersecurity/abacist",
+      "retrieved": "2027-01-02"
+    },
+    "abacist-crates": {
+      "title": "abacist on crates.io (0.1.1)",
+      "url": "https://crates.io/crates/abacist",
       "retrieved": "2027-01-02"
     },
     "billhook-repo": {
