@@ -1293,6 +1293,53 @@
       ]
     },
     {
+      "id": "tuckpoint",
+      "name": "tuckpoint",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://tuckpoint.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/tuckpoint",
+      "start": "2027-01",
+      "end": "present",
+      "description": "Changes one value in an INI file from a shell script and leaves comments, order and spacing as they were: the command line, results and exit codes of crudini 0.9.6 without Python. A command-line program and a Rust library, written independently from a specification of observed behaviour.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "no_std",
+        "Command-line tools",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "crudini's own 158 tests pass unmodified",
+        "200,000 random calls in every CI run give the same output, exit code and file as crudini, or a difference that is documented",
+        "A file is replaced whole or not at all, with its owner and permissions, and parallel calls wait for each other",
+        "No dependencies and no unsafe code; the library runs in WebAssembly",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than crudini 0.9.6 in a shell script that sets 100 options in PHP's php.ini (1.55 ms a call against 42.6 ms)",
+          "value": "27.6x",
+          "source": "github.com/Avarok-Cybersecurity/tuckpoint/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl and docs/design/03-bench.md (AMD EPYC 9V74, GitHub-hosted runner)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster with the same 100 changes in a single call, the weakest result (3.98 ms against 44.5 ms)",
+          "value": "11.2x",
+          "source": "github.com/Avarok-Cybersecurity/tuckpoint/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl and docs/design/03-bench.md (AMD EPYC 9V74, GitHub-hosted runner)",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "sources": [
+        "tuckpoint-repo",
+        "tuckpoint-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "billhook",
       "name": "billhook",
       "category": "Open Source · Rust",
@@ -2398,6 +2445,16 @@
     "abacist-crates": {
       "title": "abacist on crates.io (0.1.1)",
       "url": "https://crates.io/crates/abacist",
+      "retrieved": "2027-01-02"
+    },
+    "tuckpoint-repo": {
+      "title": "tuckpoint README and bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl at commit 1f63226",
+      "url": "https://github.com/Avarok-Cybersecurity/tuckpoint",
+      "retrieved": "2027-01-02"
+    },
+    "tuckpoint-crates": {
+      "title": "tuckpoint on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/tuckpoint",
       "retrieved": "2027-01-02"
     },
     "billhook-repo": {
