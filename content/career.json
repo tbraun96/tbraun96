@@ -1197,6 +1197,55 @@
       ]
     },
     {
+      "id": "uasift",
+      "name": "uasift",
+      "category": "Open Source · JavaScript · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://uasift.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/uasift",
+      "start": "2027-01",
+      "end": "present",
+      "description": "Reads the browser, system, device and crawler from a user-agent string: a drop-in replacement for the npm package ua-parser-js 2.0.11, and a Rust crate with the same results. Built on the original's MIT releases and a specification of observed behaviour.",
+      "technologies": [
+        "JavaScript",
+        "TypeScript",
+        "Rust",
+        "no_std",
+        "Code generation",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating takes two lines: the package name and the import",
+        "26,526 of 26,567 real user agents that it was not written from give the same result in every field; the other 41 are listed",
+        "One pass over the string leaves about nine of some 450 patterns to try",
+        "The rules are written once; the JavaScript and the Rust tables are generated from them",
+        "No other packages in an installation, no unsafe code, MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than ua-parser-js 2.0.11 on 10,100 real user agents (4.21 µs against 40.3 µs)",
+          "value": "9.6x",
+          "source": "github.com/Avarok-Cybersecurity/uasift/blob/v0.1.0/bench/results/2027-01-02-github-ubuntu-24.04-x64.jsonl and docs/design/05-bench.md (AMD EPYC 9V45, 4 vCPUs, Node.js 22.23.5, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster than the MIT line, ua-parser-js 1.0.42, on the same user agents (4.21 µs against 10.1 µs)",
+          "value": "2.4x",
+          "source": "github.com/Avarok-Cybersecurity/uasift/blob/v0.1.0/bench/results/2027-01-02-github-ubuntu-24.04-x64.jsonl and docs/design/05-bench.md (AMD EPYC 9V45, 4 vCPUs, Node.js 22.23.5, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "sources": [
+        "uasift-repo",
+        "uasift-npm",
+        "uasift-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "requote",
       "name": "requote",
       "category": "Open Source · Rust",
@@ -2184,6 +2233,21 @@
       "title": "geocrumb README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit 7a6ca05",
       "url": "https://github.com/Avarok-Cybersecurity/geocrumb",
       "retrieved": "2026-12-25"
+    },
+    "uasift-repo": {
+      "title": "uasift README and bench/results/2027-01-02-github-ubuntu-24.04-x64.jsonl at commit 4ba143c",
+      "url": "https://github.com/Avarok-Cybersecurity/uasift",
+      "retrieved": "2027-01-02"
+    },
+    "uasift-npm": {
+      "title": "@avarok/uasift on npm (0.1.0)",
+      "url": "https://www.npmjs.com/package/@avarok/uasift",
+      "retrieved": "2027-01-02"
+    },
+    "uasift-crates": {
+      "title": "uasift on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/uasift",
+      "retrieved": "2027-01-02"
     },
     "requote-repo": {
       "title": "requote README and bench/results/2027-01-02-intel-r-xeon-r-platinum-8573c.jsonl at commit c353cbe",
