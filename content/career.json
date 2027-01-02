@@ -1246,6 +1246,53 @@
       ]
     },
     {
+      "id": "jsontint",
+      "name": "jsontint",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://jsontint.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/jsontint",
+      "start": "2027-01",
+      "end": "present",
+      "description": "Pretty-prints JSON with terminal colours in Rust, with the output of the colored_json 5.0 crate byte for byte and the same names, written independently from a specification of observed behaviour.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "no_std",
+        "JSON",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "JSON text needs no other package, where colored_json brings 7; values of serde are an optional feature",
+        "Two million random documents and two million random values with random styles give the same bytes and the same errors as the original, compared in CI on every change",
+        "colored_json's own integration tests pass unmodified, and the tests of seven crates that use it end the same way",
+        "Keeps the order of keys and every digit as written if asked, which the original does not offer",
+        "No unsafe code; MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than colored_json 5.0.0 at colouring 632 KB of real JSON text (1.30 ms against 10.2 ms)",
+          "value": "7.86x",
+          "source": "github.com/Avarok-Cybersecurity/jsontint/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl and docs/design/03-bench.md (AMD EPYC 9V74, 4 vCPUs, Rust 1.101, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster on a document of long decimal numbers, the weakest result (20.3 ms against 37.5 ms)",
+          "value": "1.85x",
+          "source": "github.com/Avarok-Cybersecurity/jsontint/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl and docs/design/03-bench.md (AMD EPYC 9V74, 4 vCPUs, Rust 1.101, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "sources": [
+        "jsontint-repo",
+        "jsontint-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "requote",
       "name": "requote",
       "category": "Open Source · Rust",
@@ -2247,6 +2294,16 @@
     "uasift-crates": {
       "title": "uasift on crates.io (0.1.0)",
       "url": "https://crates.io/crates/uasift",
+      "retrieved": "2027-01-02"
+    },
+    "jsontint-repo": {
+      "title": "jsontint README and bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl at commit bc7411f",
+      "url": "https://github.com/Avarok-Cybersecurity/jsontint",
+      "retrieved": "2027-01-02"
+    },
+    "jsontint-crates": {
+      "title": "jsontint on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/jsontint",
       "retrieved": "2027-01-02"
     },
     "requote-repo": {
