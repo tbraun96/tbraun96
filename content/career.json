@@ -883,6 +883,12 @@
           "value": "2.7x",
           "source": "github.com/Avarok-Cybersecurity/vortex/blob/9965f9e/bench/results/cores-t4.jsonl and docs/design/09-bench.md (Apple M4 Pro, 48 GB, Node v22.23.3, median of 5)",
           "retrieved": "2026-11-28"
+        },
+        {
+          "label": "throughput of the default JS core against piscina 5.4.0 on 4-CPU Linux runners, 2 and 4 threads; a pool starts slower (0.70-0.76x)",
+          "value": "1.3-3.9x",
+          "source": "github.com/Avarok-Cybersecurity/vortex/blob/de398fc/docs/design/09-bench.md (vortex 0.2.1, Node.js 22.24.0, x86-64 and arm64)",
+          "retrieved": "2027-01-02"
         }
       ],
       "sources": [
