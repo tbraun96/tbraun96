@@ -1197,6 +1197,58 @@
       ]
     },
     {
+      "id": "wordsieve",
+      "name": "wordsieve",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://wordsieve.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/wordsieve",
+      "start": "2027-01",
+      "end": "present",
+      "description": "A drop-in replacement for the spellbook 0.4 Rust crate, which checks spelling with Hunspell dictionaries and suggests corrections: the same API and answers, written independently from a clean-room specification, without dependencies.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "Spell checking",
+        "Hunspell dictionaries",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating from spellbook is one line of Cargo.toml; suggestions gain most, checking and loading less",
+        "spellbook's own 136 tests pass unmodified, and CI compares the answers of both libraries on thirty of LibreOffice's dictionaries and on random and damaged ones",
+        "The tests of six projects that use spellbook end the same way with either library, checked in CI",
+        "No dependencies where spellbook has 2, no unsafe code, no_std; MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than spellbook 0.4.2 at suggesting corrections for English misspellings (0.70 against 15.1 ms a word)",
+          "value": "21.77x",
+          "source": "github.com/Avarok-Cybersecurity/wordsieve/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, one core, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster than spellbook 0.4.2 checking the words of an English book (52.6 against 73.5 ns a word)",
+          "value": "1.40x",
+          "source": "github.com/Avarok-Cybersecurity/wordsieve/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, one core, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster than spellbook 0.4.2 loading the Spanish dictionary, the smallest gain measured (8.15 against 9.18 ms)",
+          "value": "1.13x",
+          "source": "github.com/Avarok-Cybersecurity/wordsieve/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V74, one core, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "sources": [
+        "wordsieve-repo",
+        "wordsieve-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "callgrove",
       "name": "callgrove",
       "category": "Open Source · Rust · Python",
@@ -2469,6 +2521,16 @@
       "title": "geocrumb README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit 7a6ca05",
       "url": "https://github.com/Avarok-Cybersecurity/geocrumb",
       "retrieved": "2026-12-25"
+    },
+    "wordsieve-repo": {
+      "title": "wordsieve README and bench/results/2027-01-02-amd-epyc-9v74-80-core-processor.jsonl at v0.1.0",
+      "url": "https://github.com/Avarok-Cybersecurity/wordsieve",
+      "retrieved": "2027-01-02"
+    },
+    "wordsieve-crates": {
+      "title": "wordsieve on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/wordsieve",
+      "retrieved": "2027-01-02"
     },
     "callgrove-repo": {
       "title": "callgrove README and bench/results/2027-01-02-amd-epyc-9v45-96-core-processor.jsonl at v0.1.0",
