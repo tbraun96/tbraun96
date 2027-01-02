@@ -1197,6 +1197,53 @@
       ]
     },
     {
+      "id": "requote",
+      "name": "requote",
+      "category": "Open Source · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://requote.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/requote",
+      "start": "2027-01",
+      "end": "present",
+      "description": "A drop-in replacement for the snailquote 0.3 Rust crate, which writes any string as one readable word with quotes and escapes and reads it back: the same functions, results and errors, written independently from a specification of observed behaviour.",
+      "technologies": [
+        "Rust",
+        "WebAssembly",
+        "no_std",
+        "Unicode",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating is one line of Cargo.toml; snailquote's own tests and those of eight crates that use it give the same outcome",
+        "Brings no other package into a build, where snailquote brings 7",
+        "Every character of Unicode, all short strings over the characters that matter and 20 million random strings give the same results as the original, compared in CI on every change",
+        "No unsafe code, no standard library needed, one allocation of the exact size",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than snailquote 0.3.1 at escaping a commit title from the history of cargo (35.9 ns against 707 ns)",
+          "value": "19.7x",
+          "source": "github.com/Avarok-Cybersecurity/requote/blob/v0.1.0/bench/results/2027-01-02-intel-r-xeon-r-platinum-8573c.jsonl and docs/design/03-bench.md (Intel Xeon Platinum 8573C, 4 vCPUs, Rust 1.101, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster at reading the same title back (47.4 ns against 89.0 ns)",
+          "value": "1.88x",
+          "source": "github.com/Avarok-Cybersecurity/requote/blob/v0.1.0/bench/results/2027-01-02-intel-r-xeon-r-platinum-8573c.jsonl and docs/design/03-bench.md (Intel Xeon Platinum 8573C, 4 vCPUs, Rust 1.101, median of 5 processes)",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "sources": [
+        "requote-repo",
+        "requote-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "hewstone",
       "name": "hewstone",
       "category": "Open Source · TypeScript · Rust",
@@ -2137,6 +2184,16 @@
       "title": "geocrumb README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit 7a6ca05",
       "url": "https://github.com/Avarok-Cybersecurity/geocrumb",
       "retrieved": "2026-12-25"
+    },
+    "requote-repo": {
+      "title": "requote README and bench/results/2027-01-02-intel-r-xeon-r-platinum-8573c.jsonl at commit c353cbe",
+      "url": "https://github.com/Avarok-Cybersecurity/requote",
+      "retrieved": "2027-01-02"
+    },
+    "requote-crates": {
+      "title": "requote on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/requote",
+      "retrieved": "2027-01-02"
     },
     "leaptick-repo": {
       "title": "leaptick README and bench/results/2027-01-01-amd-epyc-9v74-80-core-processor.jsonl at commit 764e744",
