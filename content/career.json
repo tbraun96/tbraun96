@@ -1197,6 +1197,52 @@
       ]
     },
     {
+      "id": "hewstone",
+      "name": "hewstone",
+      "category": "Open Source · TypeScript · Rust",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://hewstone.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/hewstone",
+      "start": "2027-01",
+      "end": "present",
+      "description": "Converts Terraform and other HCL2 files to JSON in Node.js and browsers, and gives the syntax tree and references of an expression: the five functions of @cdktf/hcl2json 0.21.0, whose repository was archived in December 2025, with their names, types, results and error messages. Written independently from a specification of recorded behaviour.",
+      "technologies": [
+        "Rust",
+        "TypeScript",
+        "WebAssembly",
+        "no_std",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating takes two lines: the package name and the import",
+        "No other npm packages are installed and no crates are compiled in; the original brings 4 packages and 7 Go modules",
+        "48,970 different files of 700 public repositories give the same JSON or the same error as the original, compared in CI on every change",
+        "No unsafe code in the library, limits for nesting and number length, fuzzed on every change",
+        "MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than @cdktf/hcl2json 0.21.0 on 268 files of three AWS modules, loading included (39.7 ms against 656 ms)",
+          "value": "16.5x",
+          "source": "github.com/Avarok-Cybersecurity/hewstone/blob/v0.1.0/bench/results/2027-01-01-amd-epyc-9v45-96-core-processor.jsonl and docs/design/05-bench.md (AMD EPYC 9V45, 4 vCPUs, Node.js 22.24.0, median of 5 processes)",
+          "retrieved": "2027-01-01"
+        },
+        {
+          "label": "faster on one file of middle size, the group that gains least (8.48 ms against 104 ms)",
+          "value": "12.3x",
+          "source": "github.com/Avarok-Cybersecurity/hewstone/blob/v0.1.0/bench/results/2027-01-01-amd-epyc-9v45-96-core-processor.jsonl and docs/design/05-bench.md (AMD EPYC 9V45, 4 vCPUs, Node.js 22.24.0, median of 5 processes)",
+          "retrieved": "2027-01-01"
+        }
+      ],
+      "sources": [
+        "hewstone-repo",
+        "github-api"
+      ]
+    },
+    {
       "id": "flintstack",
       "name": "flintstack",
       "category": "Open Source · Rust",
@@ -2100,6 +2146,11 @@
     "leaptick-crates": {
       "title": "leaptick on crates.io (0.1.0)",
       "url": "https://crates.io/crates/leaptick",
+      "retrieved": "2027-01-01"
+    },
+    "hewstone-repo": {
+      "title": "Avarok-Cybersecurity/hewstone on GitHub",
+      "url": "https://github.com/Avarok-Cybersecurity/hewstone",
       "retrieved": "2027-01-01"
     },
     "flintstack-repo": {
