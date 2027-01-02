@@ -1197,6 +1197,54 @@
       ]
     },
     {
+      "id": "callgrove",
+      "name": "callgrove",
+      "category": "Open Source · Rust · Python",
+      "kind": "open-source",
+      "role": "Author",
+      "url": "https://callgrove.avarok.net",
+      "repo": "https://github.com/Avarok-Cybersecurity/callgrove",
+      "start": "2027-01",
+      "end": "present",
+      "description": "Turns the output of profilers (Python's cProfile, Linux perf, callgrind, gprof and five more) into call graphs: a drop-in replacement for the gprof2dot 2026.12.5 command with the same options and the same Graphviz text, written independently from a clean-room specification.",
+      "technologies": [
+        "Rust",
+        "no_std",
+        "WebAssembly",
+        "Graphviz",
+        "Graph algorithms",
+        "Fuzzing",
+        "Differential testing"
+      ],
+      "icon": "code",
+      "highlights": [
+        "Migrating takes one word: the name of the command",
+        "81 of gprof2dot's own 82 tests pass unmodified; the last one builds Python objects, which a program does not have",
+        "2,000 new random profiles go through both programs on every change, and the graphs are compared",
+        "Chains of calls so deep that the original ends with an error still give a graph",
+        "One program without Python, dependencies or unsafe code, MIT OR Apache-2.0 licensed"
+      ],
+      "stats": [
+        {
+          "label": "faster than gprof2dot 2026.12.5 from the cProfile file of a Sphinx build to the graph (13.0 ms against 139 ms)",
+          "value": "10.8x",
+          "source": "github.com/Avarok-Cybersecurity/callgrove/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v45-96-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V45, whole program, median of 5 rounds)",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "label": "faster than gprof2dot 2026.12.5 on the same file with every node, the smallest gain of 13 recordings (39.7 ms against 403 ms)",
+          "value": "10.1x",
+          "source": "github.com/Avarok-Cybersecurity/callgrove/blob/v0.1.0/bench/results/2027-01-02-amd-epyc-9v45-96-core-processor.jsonl and README.md (GitHub-hosted runner, AMD EPYC 9V45, whole program, median of 5 rounds)",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "sources": [
+        "callgrove-repo",
+        "callgrove-crates",
+        "github-api"
+      ]
+    },
+    {
       "id": "uasift",
       "name": "uasift",
       "category": "Open Source · JavaScript · Rust",
@@ -2421,6 +2469,16 @@
       "title": "geocrumb README and bench/results/2026-12-25-github-ubuntu-24.04-x64.jsonl at commit 7a6ca05",
       "url": "https://github.com/Avarok-Cybersecurity/geocrumb",
       "retrieved": "2026-12-25"
+    },
+    "callgrove-repo": {
+      "title": "callgrove README and bench/results/2027-01-02-amd-epyc-9v45-96-core-processor.jsonl at v0.1.0",
+      "url": "https://github.com/Avarok-Cybersecurity/callgrove",
+      "retrieved": "2027-01-02"
+    },
+    "callgrove-crates": {
+      "title": "callgrove on crates.io (0.1.0)",
+      "url": "https://crates.io/crates/callgrove",
+      "retrieved": "2027-01-02"
     },
     "uasift-repo": {
       "title": "uasift README and bench/results/2027-01-02-github-ubuntu-24.04-x64.jsonl at commit 4ba143c",
